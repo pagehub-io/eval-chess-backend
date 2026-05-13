@@ -1,0 +1,7 @@
+services:
+  chess-api:
+    build: .
+    ports:
+      - "8003:8003"
+    # State is in-memory; nothing to persist.
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8003

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-chess
+pydantic
+# test/dev deps (kept here so `make test` and the Docker image work without extra files)
+httpx
+pytest
